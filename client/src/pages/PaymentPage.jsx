@@ -9,7 +9,7 @@ import { SiPaytm } from "react-icons/si";
 import { useCart } from "../context/CartContext";
 import { useLocation, useNavigate } from "react-router-dom";
 import toast from "react-hot-toast";
-import QR from "../assets/QR.jpeg";
+import QR from "../assets/QR.jpg";
 import axios from "../config/api";
 
 const PaymentPage = () => {
